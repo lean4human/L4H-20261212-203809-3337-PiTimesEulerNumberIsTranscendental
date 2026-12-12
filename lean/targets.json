@@ -31,8 +31,8 @@
         "locator": "Open questions on transcendence of numbers, the entry on the product of pi and Euler’s number, lines 39–44.",
         "path": "README.md",
         "prior_credit": "The Formal Conjectures Authors are credited for the source statement. The historical proposer and year of first proposal are unverified. Eric W. Weisstein records the disjunction for the sum and product. Michel Waldschmidt explains the conditional consequence of Schanuel’s conjecture.",
-        "revision": "db51384adb1e37853e2de22ac92c4e90f3854954",
-        "sha256": "bf03986343478455b99b145c276da546d79ac7aab0c05f5c1f3bb7cda396b263"
+        "revision": "ab58a564792dd939cb1bdc9aaa2de513aa2bcaa4",
+        "sha256": "1e85f14b77b40e2be1e37ba5d1271b5792270797db66f35c18341a18f5fed84f"
       },
       "state": "preparing",
       "target_digest": "7532806cb2ff86925d9c4d6d59865b85897958a8e67d76cb15c63d6a025eca92"
