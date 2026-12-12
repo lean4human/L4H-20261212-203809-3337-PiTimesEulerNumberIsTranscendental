@@ -1,3 +1,19 @@
+# Transcendence of the product of pi and Euler’s number
+
+## Original statement
+
+Is the real number $\pi e$ transcendental over $\mathbb{Q}$? That is, is $\pi e$ a root of no nonzero polynomial with rational coefficients?
+
+## Source or original work
+
+The Formal Conjectures Authors, Open questions on transcendence of numbers, the entry on the product of pi and Euler’s number.
+
+## Definitions and assumptions
+
+Here $\pi$ is the circle constant and $e=\exp(1)$ is the base of the natural logarithm.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
