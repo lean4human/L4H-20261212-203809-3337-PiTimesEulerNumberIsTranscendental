@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Both factors are positive and the product is nonzero. The source specifies a single value and no exceptional cases.",
+      "clause": "real-product",
+      "conclusion": "The target asks for transcendence of this product over the rationals. The Chinese question has the same subject and predicate.",
+      "definitions": "Real.exp 1 denotes Euler’s number and Real.pi denotes pi. The multiplication is real. Commutativity gives the product written in the manuscript.",
+      "dependencies": "The target uses Mathlib’s real constants, real multiplication, and transcendence predicate for the rational algebra of the reals.",
+      "hypotheses": "The target states the question unconditionally. It has an empty hypothesis list.",
+      "nonvacuity": "The target tests the algebraic status of a specified real number. Proof of its negation would establish algebraicity.",
+      "quantifiers": "The statement is closed over one fixed real product. It introduces no variable constants.",
+      "scope_and_credit": "The Formal Conjectures Authors record the standalone product in the fixed Transcendental file at lines 39–44. The earlier fixed Schanuel file records it separately at lines 96–98. The original proposer and date remain unverified. Weisstein’s Transcendental Number entry records the disjunction and the open status of each member.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero polynomial is excluded. A nonzero constant cannot vanish. Polynomials of every positive degree are included.",
+      "clause": "polynomial-characterization",
+      "conclusion": "The polynomial sentence restates the same proposition. A proof excludes all polynomial relations in scope. A disproof gives existence of a relation. Irrationality alone excludes linear relations and leaves higher degrees open.",
+      "definitions": "Transcendental over the rationals means that the number is not algebraic over the rationals. Algebraicity means that some nonzero rational polynomial evaluates to zero at the number.",
+      "dependencies": "The correspondence uses the definition of algebraicity by rational polynomial evaluation and its negation as transcendence.",
+      "hypotheses": "The rational coefficients are evaluated through the canonical embedding into the reals. The characterization is unconditional.",
+      "nonvacuity": "An irrational algebraic real illustrates the stronger requirement. The square root of two is irrational and satisfies the polynomial with leading term the square and constant term minus two.",
+      "quantifiers": "The transcendence predicate excludes every nonzero polynomial with rational coefficients that could vanish at the product. The degree and coefficients are unrestricted.",
+      "scope_and_credit": "Waldschmidt’s March 2021 slides 30–31 give the conditional context. Under Schanuel’s conjecture, Euler’s number and pi are algebraically independent. A nonzero univariate polynomial relation for their product would give a nonzero bivariate polynomial relation for the pair.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The exponential is evaluated at the real number one. Both constants have their usual positive real values.",
+      "clause": "constants",
+      "conclusion": "The product uses the two constants identified in both language versions.",
+      "definitions": "Real.exp 1 is the real exponential at one, which is the base of the natural logarithm. Real.pi is the circle constant.",
+      "dependencies": "Mathlib supplies Real.exp, Real.pi, and multiplication of real numbers.",
+      "hypotheses": "These sentences identify constants. They add no assumptions.",
+      "nonvacuity": "These definitions determine a concrete positive real product.",
+      "quantifiers": "Both constants have fixed values in the reals.",
+      "scope_and_credit": "The fixed upstream product declaration uses the real exponential at one and the real pi constant. The frozen manuscript spells out those two definitions.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6b78e501e696d2c34c1e13a1b85dd069e8c39bd081824d854072061dcdc0a344",
+  "repository": "lean4human/L4H-20261212-203809-3337-PiTimesEulerNumberIsTranscendental",
+  "reviewer_operation": "site-review-_czL9Cm1GsDOEpGxHvLKiWnUiUwfhCVW40a0oO9WjLc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Lines 39–44 of the fixed Formal Conjectures source give the entire standalone question about the product. The frozen English and Chinese statements include the same product and rational coefficient field, the same polynomial reformulation, and the same constant definitions. Lines 32–37 state a separate open question about the sum. Lines 129–137 record the established sum-or-product disjunction. If the sum and product were both algebraic, Euler’s number and pi would be roots of a monic quadratic over the algebraic numbers. The linear coefficient is the negative of the sum, and the constant coefficient is the product. Transitivity of algebraicity would contradict their known transcendence. The disjunction still leaves the product’s status open.",
+  "source_digest": "1e85f14b77b40e2be1e37ba5d1271b5792270797db66f35c18341a18f5fed84f",
+  "target_id": "proposition"
+}
