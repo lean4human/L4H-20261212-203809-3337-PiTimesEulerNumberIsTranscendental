@@ -1,0 +1,87 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Is the real number $\\pi e$ transcendental over $\\mathbb{Q}$?",
+      "id": "real-product",
+      "lean_fragment": "Transcendental ℚ (Real.exp 1 * Real.pi)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "That is, is $\\pi e$ a root of no nonzero polynomial with rational coefficients?",
+      "id": "polynomial-characterization",
+      "lean_fragment": "Transcendental ℚ (Real.exp 1 * Real.pi)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Here $\\pi$ is the circle constant and $e=\\exp(1)$ is the base of the natural logarithm.",
+      "id": "constants",
+      "lean_fragment": "Real.exp 1 * Real.pi",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-ab58a564792dd939cb1bdc9aaa2de513aa2bcaa4",
+  "reading": {
+    "en": {
+      "contribution": "This question asks for the algebraic status of a single real number. A proof would rule out every nonzero polynomial with rational coefficients as a polynomial relation for the product. A disproof would establish that such a relation exists. Irrationality would rule out only linear relations.",
+      "credit": "The Formal Conjectures Authors record the source question. The original proposer and date remain unverified. Eric W. Weisstein records the result about the sum and product. Michel Waldschmidt explains how Schanuel’s conjecture would imply algebraic independence of Euler’s number and pi, which would imply transcendence of the product.",
+      "motivation": "Euler’s number and pi are each transcendental. At least one of their sum and product is transcendental, but the status of the product by itself is open.",
+      "statement": "Is the real number $\\pi e$ transcendental over $\\mathbb{Q}$? That is, is $\\pi e$ a root of no nonzero polynomial with rational coefficients?",
+      "title": "Transcendence of the product of pi and Euler’s number"
+    },
+    "zh": {
+      "contribution": "本题要确定一个具体实数的代数性质。证明将排除乘积满足任何非零有理系数多项式的可能。否证将确定存在这样的多项式。无理性只能排除一次多项式关系。",
+      "credit": "Formal Conjectures 作者群记录了本题。最早的提出者和提出时间尚未核实。埃里克·韦斯坦记载了关于和与积的已知结果。米歇尔·瓦尔德施密特说明了如何从沙努埃尔猜想推出自然对数的底与圆周率代数独立，从而推出乘积超越。",
+      "motivation": "自然对数的底和圆周率各自都是超越数。已知两者的和与积至少有一个是超越数，乘积本身是否超越仍是开放问题。",
+      "statement": "实数 $\\pi e$ 是否在 $\\mathbb{Q}$ 上超越？也就是说，是否不存在以 $\\pi e$ 为根的非零有理系数多项式？",
+      "title": "圆周率与自然对数底数之积的超越性"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-203809-3337-PiTimesEulerNumberIsTranscendental",
+  "review_scope": {
+    "boundary_cases": "The zero polynomial is excluded. Nonzero constant polynomials never vanish. Every positive degree and every rational coefficient choice is covered.",
+    "correspondence": {
+      "conclusion": "The product is transcendental over the rationals exactly when every nonzero rational polynomial evaluates to a nonzero real number at the product.",
+      "correspondence": "The frozen Lean proposition has the same predicate and operands as the fixed upstream declaration. Commutativity of real multiplication identifies its order of factors with the English and Chinese text.",
+      "definitions": "Real.exp 1 denotes Euler’s number, Real.pi denotes the circle constant, and multiplication forms their real product.",
+      "hypotheses": "The question concerns two fixed constants and has an empty list of hypotheses.",
+      "reviewer": "site-review-_czL9Cm1GsDOEpGxHvLKiWnUiUwfhCVW40a0oO9WjLc",
+      "scope": "The statement concerns the product alone. The separate question about the sum and the established sum-or-product disjunction give context. Schanuel’s conjecture would imply the product’s transcendence.",
+      "source_statement": "The fixed Formal Conjectures entry at lines 39–44 asks whether the product of Euler’s number and pi is transcendental over the rationals."
+    },
+    "dependencies": "Mathlib supplies the real exponential, pi, real multiplication, the rational algebra structure on the reals, and the transcendence predicate.",
+    "domains": "The product and polynomial evaluations are real. The polynomial coefficients are rational and enter the reals through the canonical algebra map.",
+    "nonvacuity": "The operands are fixed positive real numbers. A proof excludes all nonzero rational polynomial relations, and a disproof establishes the existence of one.",
+    "preparer": "site-publication-ab58a564792dd939cb1bdc9aaa2de513aa2bcaa4",
+    "reviewer": "site-review-_czL9Cm1GsDOEpGxHvLKiWnUiUwfhCVW40a0oO9WjLc",
+    "source_sha256": "1e85f14b77b40e2be1e37ba5d1271b5792270797db66f35c18341a18f5fed84f",
+    "target_digest": "7532806cb2ff86925d9c4d6d59865b85897958a8e67d76cb15c63d6a025eca92"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "The Formal Conjectures Authors"
+    ],
+    "locator": "Open questions on transcendence of numbers, the entry on the product of pi and Euler’s number, lines 39–44.",
+    "path": "README.md",
+    "prior_credit": "The Formal Conjectures Authors are credited for the source statement. The historical proposer and year of first proposal are unverified. Eric W. Weisstein records the disjunction for the sum and product. Michel Waldschmidt explains the conditional consequence of Schanuel’s conjecture.",
+    "revision": "ab58a564792dd939cb1bdc9aaa2de513aa2bcaa4",
+    "sha256": "1e85f14b77b40e2be1e37ba5d1271b5792270797db66f35c18341a18f5fed84f"
+  },
+  "source_digest": "1e85f14b77b40e2be1e37ba5d1271b5792270797db66f35c18341a18f5fed84f",
+  "sources": {
+    "README.md": {
+      "sha256": "1e85f14b77b40e2be1e37ba5d1271b5792270797db66f35c18341a18f5fed84f"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\nTranscendental ℚ (Real.exp 1 * Real.pi)\n)\n",
+    "state": "preparing",
+    "target_digest": "7532806cb2ff86925d9c4d6d59865b85897958a8e67d76cb15c63d6a025eca92"
+  },
+  "target_id": "proposition"
+}
