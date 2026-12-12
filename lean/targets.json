@@ -9,5 +9,33 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-203809-3337-PiTimesEulerNumberIsTranscendental",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Is the real number $\\pi e$ transcendental over $\\mathbb{Q}$? That is, is $\\pi e$ a root of no nonzero polynomial with rational coefficients?",
+          "title": "Transcendence of the product of pi and Euler’s number",
+          "value": "The target isolates the arithmetic nature of a specific product. A proof excludes polynomial relations of every degree, while a disproof establishes an algebraic relation."
+        },
+        "zh": {
+          "statement": "实数 $\\pi e$ 是否在 $\\mathbb{Q}$ 上超越？也就是说，是否不存在以 $\\pi e$ 为根的非零有理系数多项式？",
+          "title": "圆周率与自然对数底数之积的超越性",
+          "value": "这个命题单独确定这一乘积的算术性质。证明将排除所有次数的非零有理系数多项式关系，否证将建立一个这样的关系。"
+        }
+      },
+      "source": {
+        "authors": [
+          "The Formal Conjectures Authors"
+        ],
+        "locator": "Open questions on transcendence of numbers, the entry on the product of pi and Euler’s number, lines 39–44.",
+        "path": "README.md",
+        "prior_credit": "The Formal Conjectures Authors are credited for the source statement. The historical proposer and year of first proposal are unverified. Eric W. Weisstein records the disjunction for the sum and product. Michel Waldschmidt explains the conditional consequence of Schanuel’s conjecture.",
+        "revision": "db51384adb1e37853e2de22ac92c4e90f3854954",
+        "sha256": "bf03986343478455b99b145c276da546d79ac7aab0c05f5c1f3bb7cda396b263"
+      },
+      "state": "preparing",
+      "target_digest": "7532806cb2ff86925d9c4d6d59865b85897958a8e67d76cb15c63d6a025eca92"
+    }
+  }
 }
